@@ -1,0 +1,12 @@
+class Solution {
+    public double myPow(double x, int n) {
+        long power = n;
+
+        if (power >= 0) {
+            return Math.pow(x, power);
+        }
+        else {
+            return 1 / Math.pow(x, Math.abs(power));
+        }
+    }
+}
